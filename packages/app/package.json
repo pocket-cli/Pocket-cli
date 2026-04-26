@@ -1,0 +1,7 @@
+{
+  "name": "@droid/app",
+  "version": "1.0.0",
+  "description": "Web-based UI dashboard",
+  "main": "index.js",
+  "type": "module"
+}

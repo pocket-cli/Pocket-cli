@@ -1,0 +1,19 @@
+{
+  "name": "droid-cli-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Termux-native AI coding agent powered by Puter.js",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "npm run start --workspace=droid-cli",
+    "test:puter": "node packages/droid-cli/test-puter.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@droid/sdk",
+  "version": "1.0.0",
+  "description": "Client SDK for Droid CLI",
+  "main": "index.js",
+  "type": "module"
+}

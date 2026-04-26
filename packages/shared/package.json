@@ -1,0 +1,7 @@
+{
+  "name": "@droid/shared",
+  "version": "1.0.0",
+  "description": "Shared utilities and types",
+  "main": "index.js",
+  "type": "module"
+}
